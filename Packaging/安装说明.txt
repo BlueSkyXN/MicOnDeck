@@ -1,0 +1,11 @@
+MicOnDeck · 麦就位
+macOS 15 或更高版本
+
+1. 将 MicOnDeck.app 拖入「应用程序」并打开。应用图标为带声波的手机，运行时显示在菜单栏。
+2. 点击「下载并配置」从 GitHub 获取签名的 usbip-macos v0.1.0 组件。也可以选择已下载的 usbip.app 或原版 usbip-0.1.0.dmg。配置完成后无需单独启动组件。
+3. 锁定附近的 iPhone，在两台设备上开启 Wi-Fi 和蓝牙，确认连续互通相机已打开。在 MicOnDeck 里开启无线输入。
+4. 手机带对勾表示已就绪。点击「将 iPhone 设为系统输入」，或在会议软件内选择 iPhone。MicOnDeck (Silent) 只是占位设备，不会有声音。
+5. 菜单栏手机内出现波形时，表示系统报告 iPhone 输入正在使用。结束收音请退出相关应用或离开系统声效输入页。关闭开关或退出 MicOnDeck 可撤销模拟设备。
+
+组件来源：https://github.com/karstx/usbip-macos/releases/tag/v0.1.0
+本应用为本地开发签名版，尚未公证。请勿关闭系统安全功能。
